@@ -4,7 +4,7 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="DatabaseTools.DbTools" Version="1.0.9839.31303" />
+    <PackageVersion Include="DatabaseTools.DbTools" Version="1.0.9840.39798" />
     <PackageVersion Include="Polly.Core" Version="8.9.1" />
     <PackageVersion Include="SonarAnalyzer.CSharp" Version="10.38.0.16364" />
     <PackageVersion Include="Microsoft.Extensions.Configuration" Version="11.0.1" />
